@@ -1,20 +1,20 @@
 {
-  "name": "mwtypes",
-  "package": "mwtypes",
-  "version": "1.0.0",
-  "title": "مكتبة mwtypes — مكتبة mwtypes للغة APL للغة APL",
-  "description": "مكتبة mwtypes للغة APL. كلمات عربية للغة APL تلف حزمة mwtypes.",
-  "entry": "mwtypes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mwtypes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mwtypes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mwtypes"
+ "name": "mwtypes",
+ "package": "mwtypes",
+ "version": "1.0.0",
+ "title": "مكتبة mwtypes للغة APL",
+ "description": "مكتبة mwtypes للغة APL. كلمات عربية للغة APL تلف حزمة mwtypes.",
+ "entry": "mwtypes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mwtypes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mwtypes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mwtypes"
 }
