@@ -3,7 +3,7 @@
  "package": "mwtypes",
  "version": "1.0.0",
  "title": "مكتبة mwtypes للغة APL",
- "description": "مكتبة mwtypes للغة APL. كلمات عربية للغة APL تلف حزمة mwtypes.",
+ "description": "أنواع لمعالجة بيانات MediaWiki بأسماء عربية: الصفحات والطوابع الزمنية.",
  "entry": "mwtypes_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
